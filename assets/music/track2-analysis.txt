@@ -1,0 +1,61 @@
+Analyzing 1 input(s) with gemini-4-hydrogen...
+Here is the trailer-editor breakdown of the cue:
+
+### 1. Timestamped Breakdown (0.1 s resolution)
+
+* **00:00.0 – 00:00.5** | Silence
+* **00:00.5 – 00:01.4** | **Riser:** Short orchestral/cymbal swell
+* **00:01.4 – 00:07.0** | **Section 1 – Intro Fanfare** (bright, sweeping brass and strings)
+  * **00:01.4** | **Big Hit:** Opening fanfare downbeat (brass, crash cymbal, low percussion)
+  * **00:03.6** | **Accent:** Mid-fanfare brass/cymbal hit
+  * **00:05.9** | **Big Hit:** Fanfare peak cadence with crash cymbal
+  * **00:06.0 – 00:07.0** | Brief decay with a quick snare pickup (~00:06.8)
+* **00:07.0 – 00:14.2** | **Section 2 – Main Groove A** (upbeat marimba/pluck ostinato with light pop-orchestral beat)
+  * **00:07.0** | **Impact:** Groove drop-in
+  * **00:10.6** | **Accent:** Light 4-bar turnaround / percussion fill
+* **00:14.2 – 00:21.5** | **Section 3 – Main Groove B / Build** (brass stabs and fuller drums join)
+  * **00:14.2** | **Big Hit:** Strong section entry (brass stabs + drum/cymbal impact)
+  * **00:17.8** | **Accent:** Mid-phrase brass/percussion hit
+  * **00:20.8 – 00:21.5** | **Riser/Fill:** Short drum fill lifting into next section
+* **00:21.5 – 00:28.7** | **Section 4 – Melodic Lift** (soaring lead strings/synth melody enters)
+  * **00:21.5** | **Big Hit:** Major section impact + crash cymbal
+  * **00:25.1** | **Accent:** Phrase turnaround / drum fill
+  * **00:28.0 – 00:28.7** | **Riser/Fill:** Snare/orchestral build into climax
+* **00:28.7 – 00:37.3** | **Section 5 – Full Climax & Button** (peak energy, full ensemble)
+  * **00:28.7** | **Big Hit:** Full climax downbeat + crash cymbal
+  * **00:32.3** | **Accent:** Mid-climax brass/percussion accent
+  * **00:35.9** | **Big Hit:** Final cadence tag begins
+  * **00:36.4 & 00:36.8** | **Accents:** Syncopated buildup hits
+  * **00:37.3** | **Big Final Hit:** Main cue button (full orchestral hit + crash + boom)
+* **00:37.3 – 00:40.0** | **Tail:** Clean reverb/cymbal decay
+* **00:40.0 – 00:44.0** | **Silence:** Complete 4.0 s stop/gap
+* **00:44.0 – 00:45.2** | **Riser:** Reverse cymbal / orchestral swell
+* **00:45.2 – 00:53.5** | **Section 6 – Outro Stinger / Logo Tag** (slow, grand orchestral resolution)
+  * **00:45.2** | **Big Hit:** Dramatic stinger impact (low boom + brass/strings)
+  * **00:50.4** | **Accent/Resolution:** Final orchestral chord hit
+  * **00:50.4 – 00:53.5** | **Tail:** Long decay; audio **ends cleanly at 00:53.5** (file ends at 00:54.0).
+
+---
+
+### 2. Best Contiguous 28-Second Excerpt
+
+* **Recommended Window:** **`00:14.2 – 00:42.2`** *(or **`00:14.1 – 00:42.1`** to catch the transient cleanly)*
+
+**Why this works best (and exact cut points):**
+The cue sits on a ~3.6 s half-phrase / ~7.2 s full-phrase grid, and the only other major openings either lack a clean tail inside 28 s (`00:01.4–00:29.4`) or hit the 4-second dead silence mid-trailer (`00:25.1–00:53.1`). Starting at **00:14.2** gives you a continuous upward ramp with zero dead air in the middle:
+
+* **0.0 s** (`00:14.2`): **Strong starting hit** (brass stabs + drums) — Title/hook open
+* **3.6 s** (`00:17.8`): **Accent** — Scene cut 1
+* **7.3 s** (`00:21.5`): **Big hit** (melodic lift) — Scene cut 2
+* **10.9 s** (`00:25.1`): **Accent/fill** — Scene cut 3
+* **14.5 s** (`00:28.7`): **Big hit** (climax drop) — Scene cut 4 / gameplay peak
+* **18.1 s** (`00:32.3`): **Accent** — Scene cut 5
+* **21.7 s** (`00:35.9`): **Big hit** (tag start) — Final feature / call-to-action card
+* **23.1 s** (`00:37.3`): **Big final button hit** — Main title reveal
+* **23.1 – 25.8 s** (`00:37.3 – 00:40.0`): **Clean decay tail** (leaves ~2.2 s of silence from 25.8–28.0 s for release date / platform logos / rating slate, or you can shift the window 1 s earlier to `00:13.2–00:41.2` if you want a 1 s pickup before the first hit and the final button at **24.1 s**).
+
+---
+
+### 3. Overall Quality / Fun Rating
+
+**7.5 / 10** — Very crisp, cheerful, and polished (classic Nintendo-style showcase / uplifting adventure-game vibe). The built-in 4-second pause + separate stinger at `00:44.0` is super editor-friendly for logo tags, though the strict 3.6 s/7.2 s phrasing makes it slightly bouncy/repetitive until the big lift at `00:21.5`.

@@ -1,0 +1,10 @@
+import { launch, boot, go, setHud } from './lib.mjs';
+const { browser, page } = await launch();
+await boot(page, 'taichung');
+await go(page, 'taichung', 'theater');
+await page.screenshot({ path: 'shots/new-hud.png' });
+await page.evaluate(() => window.__showcase.openCharacterSelect());
+await page.waitForTimeout(2500);
+await page.screenshot({ path: 'shots/new-charsel.png' });
+console.log(await page.evaluate(() => [...document.querySelectorAll('button, [role=option], [data-character]')].slice(0,40).map(b => (b.id||'')+'|'+(b.className||'')+'|'+(b.getAttribute('aria-label')||b.textContent.trim().slice(0,30))).join('\n')));
+await browser.close();

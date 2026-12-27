@@ -1,0 +1,15 @@
+node_modules/
+out/
+.vercel/
+game/
+capture/frames/
+shots/
+public/footage/
+site/*.mp4
+site/poster.jpg
+assets/music/cue-raw.wav
+*.log
+capture/frames2/
+shots2/
+public/footage2/
+.env*

@@ -1,0 +1,22 @@
+{
+  "name": "poke-3d-city-trailer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Trailer out/trailer.mp4",
+    "render:vertical": "remotion render TrailerVertical out/trailer-vertical.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/media-utils": "^4.0.551",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,66 @@
+Analyzing 1 input(s) with gemini-4-hydrogen...
+### Timestamped Cue Breakdown (to 0.1 s)
+
+*Tempo is steady at ~131.5 BPM, with built-in stops and a rhythmic turnaround before the bridge.*
+
+* **0:00.0 – 0:01.2** — **Lead-in Silence**: Clean silent pre-roll.
+* **0:01.2 – 0:06.3** — **Section 1: Intro Fanfare**
+  * **0:01.2**: **Big Opening Hit** (full orchestral chord + cymbal/percussion impact).
+  * **0:02.6, 0:03.6, 0:04.5**: Broad harmonic/brass chord pushes.
+  * **0:05.3 – 0:06.3**: **Riser** (sweeping upward strings + snare/timpani swell).
+* **0:06.3 – 0:20.9** — **Section 2: Main Theme A (Driving Groove)**
+  * **0:06.3**: **Big Drop / Impact** (hybrid kick/snare groove, synth bass, staccato strings, brass).
+  * **0:10.0**: Light melodic punctuation/accent.
+  * **0:13.6**: **Mid-Section Hit** (cymbal crash + fuller brass countermelody enters).
+  * **0:17.3**: Brass/string phrase accent.
+  * **0:20.9**: **Sharp Hit + Sudden Stop**.
+* **0:21.0 – 0:22.7** — **Micro-Break / Transition 1**
+  * **0:21.0 – 0:22.2**: **Near-Silence / Drop-out** (drums/bass cut; only light bell/celesta shimmer).
+  * **0:22.2 – 0:22.7**: **Riser / Drum Fill** (snare fill + upward run).
+* **0:22.7 – 0:30.0** — **Section 3: Main Theme B (Elevated Groove)**
+  * **0:22.7**: **Big Drop / Impact** (drums return with brighter bells/glockenspiel & punchy brass).
+  * **0:26.4**: **Mid-Section Accent** (cymbal/brass downbeat).
+  * **0:30.0**: **Sharp Hit + Sudden Stop**.
+* **0:30.1 – 0:31.8** — **Micro-Break / Transition 2**
+  * **0:30.1 – 0:31.2**: **Brief Pause / Drop-out** (clean space with light residual shimmer).
+  * **0:31.2 – 0:31.8**: **Riser / Drum Fill** (woodwind/celesta upward flourish + snare/kick pickup).
+* **0:31.8 – 0:42.0** — **Section 4: Main Theme C / Climax A**
+  * **0:31.8**: **Big Drop / Impact** (full ensemble in upper octave, crashing cymbals).
+  * **0:35.5**: **Strong Downbeat Accent** (kick/cymbal/brass phrase restart).
+  * **0:39.2**: **Big Brass & Percussion Hit** (turnaround accent).
+  * **0:41.0 – 0:41.9**: Syncopated cadence punches leading into the stop.
+  * **0:42.0**: **Cadence Hit + Drop-out** (cymbal wash decays into quiet bridge).
+* **0:42.0 – 0:49.3** — **Section 5: Lyrical Bridge / Breakdown**
+  * **0:42.0 – 0:47.5**: Lush, drumless breakdown (warm strings, horns, harp/celesta glissandos).
+  * **0:45.6**: Gentle harmonic swell/shimmer.
+  * **0:47.5 – 0:49.3**: **Riser** (emotional string/brass crescendo + timpani/cymbal swell).
+* **0:49.3 – 1:04.8** — **Section 6: Grand Finale / Climax B**
+  * **0:49.3**: **Big Impact Drop** (triumphant sweeping melody, heavy timpani, snare, cymbal crash).
+  * **0:53.0**: **Big Accent / Crash** (brass climbs higher).
+  * **0:56.6**: **Big Soaring Lift Hit** (harmonic lift + crash).
+  * **0:58.5 – 0:59.8**: **Final Riser** (snare/timpani roll + rising brass/strings).
+  * **0:59.8**: **Penultimate Punch Hit**.
+  * **1:00.3**: **Massive Final Button Hit** (full tutti orchestra, brass, timpani, crash).
+  * **1:00.3 – 1:04.8**: **Tail / Ending** — Long, clean reverb, brass, and cymbal decay fading completely to silence by **1:04.8** (file ends at **1:05.0**).
+
+---
+
+### Best Contiguous 28-Second Trailer Excerpt
+
+* **Recommended Excerpt:** **`0:35.5` – `1:03.5`** *(28.0 s total)*
+
+**Why this cut works best (relative trailer timeline):**
+* **`0.0 s` (`0:35.5`) — Strong Opening Hit:** Lands cleanly on the bar-3 downbeat impact of Climax A (kick, cymbal, and bright brass), launching immediately into high energy.
+* **`3.7 s` (`0:39.2`) — Scene Cut Hit 1:** Big brass/percussion hit right in the ~4 s window.
+* **`6.5 s` (`0:42.0`) — Scene Cut Hit 2 + Breather:** Sharp cadence hit into the quiet lyrical bridge—ideal for a mid-trailer title card, story beat, or gameplay reveal pause (note: there is a 7.3 s breather before the next big drum impact, with a soft swell at **`10.1 s` / `0:45.6`** and a riser starting at **`12.0 s` / `0:47.5`**).
+* **`13.8 s` (`0:49.3`) — Scene Cut Hit 3:** Massive Finale drop after the riser—great for kicking off the final montage.
+* **`17.5 s` (`0:53.0`) — Scene Cut Hit 4:** Big crash/brass lift (~3.7 s later).
+* **`21.1 s` (`0:56.6`) — Scene Cut Hit 5:** Huge soaring lift hit (~3.6 s later), followed by a 2-second final drum/brass roll.
+* **`24.8 s` (`1:00.3`) — Big Final Hit (following a `24.3 s` / `0:59.8` double-punch):** Hits the track's true climax button right in the requested 24–25 s window (perfect for the game logo slam).
+* **`24.8 s – 28.0 s` (`1:00.3` – `1:03.5`) — Natural Tail:** Leaves a clean 3.2-second natural reverb/cymbal ring-out for ESRB/platform logos or call-to-action text (apply a gentle 0.5 s fade at `1:03.0–1:03.5` to smooth the very last whisper of room tail).
+
+---
+
+### Overall Quality / Fun Rating
+
+**8.5 / 10** — Bright, celebratory, and super well-structured for editing. It has that infectious, heroic adventure/kart-racer energy, crisp built-in stop-downs (`0:20.9` and `0:30.0`) that are a dream for trailer editors, and a genuinely satisfying button ending. The only slight limitation for ultra-fast cutting is the 7.3-second drumless bridge (`0:42.0–0:49.3`), though in practice that dynamic contrast makes the final climax hit much harder.
