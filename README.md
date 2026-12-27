@@ -1,7 +1,7 @@
 # Poke 3D City trailer
 
 Remotion trailer for https://poke-3d-city.vercel.app (game repo: https://github.com/rolottr/poke-3d-city).
-Review page: https://poke-3d-city-trailer.vercel.app · Downloads: see the GitHub Releases of this repo.
+Downloads: see the GitHub Releases of this repo.
 
 Two cuts live side by side:
 - **Cut 2** (current): compositions `Trailer2` and `Trailer2Vertical` in `src/Trailer2.tsx`. Every city is two
